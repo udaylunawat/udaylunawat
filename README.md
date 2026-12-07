@@ -32,7 +32,7 @@ role:        Forward Deployed Engineer (GenAI) @ Google
 location:    Mumbai, India
 experience:  7+ years · Agentic AI, Production ML, MLOps, SWE
 focus:       [Multi-Agent Orchestration, Evaluation & Observability, Production Cloud AI]
-cert:        Claude Certified Architect
+cert:        Google Professional Cloud Architect, Claude Certified Architect (Agentic and Claude Code)
 philosophy:  "Make complex AI systems simple to operate, measure, and ship."
 ```
 
